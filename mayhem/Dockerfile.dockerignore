@@ -1,0 +1,5 @@
+# Build-context filter for mayhem/Dockerfile (BuildKit reads <Dockerfile>.dockerignore).
+# Keep the whole repo incl. .git; drop only local build outputs.
+build-mayhem/
+/fuzz_*
+ctrf-report.json
