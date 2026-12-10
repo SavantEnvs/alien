@@ -1,0 +1,1 @@
+[{"userName":"alice","starsReceived":5,"starsGiven":2,"timestamp":"2024-01-01","online":true,"lastDayOnline":true,"timeSpent":1200,"gpu":"RTX 4090"},{"userName":"bob","starsReceived":0,"starsGiven":0,"timestamp":"2024-02-02","online":false,"lastDayOnline":false,"timeSpent":0,"gpu":""}]
